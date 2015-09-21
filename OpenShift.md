@@ -11,7 +11,7 @@ To use slackin on OpenShift, follow these instructions:
 1. Identify the following variable values:
 
   - `SLACK_SUBDOMAIN`: Your Slack's subdomain (the `this` part in `this.slack.com`),
-  - `SLACK_API_TOKEN`: A Slack API token (find it on https://api.slack.com/web)
+  - `SLACK_API_TOKEN`: A Slack API token for an admin user (not an owner, but an admin user — you may have to create a new user) (find it on https://api.slack.com/web)
   - `SLACK_CHANNELS` (optional): Comma-separated list of single guest channels to invite them to (leave blank for a normal, all-channel invite). In order to make this work, you have to have a paid account. You'll only be able to invite as many people as your number of paying members times 5.
   
   And set them for the app using:
