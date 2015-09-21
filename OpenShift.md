@@ -26,15 +26,15 @@ To use slackin on OpenShift, follow these instructions:
   rhc alias-add $SLACK_CUSTOM_DOMAIN -a slackin
   ```
   
-  Where `$SLACK_CUSTOM_DOMAIN` is something like `slack.bevry.me` where `bevry.me` is your domain name. Then create CNAME record with your DNS host pointing `slack.YOUR_DOMAIN.COM` to `slackin-YOUR_OPENSHIFT_NAMESPACE.rhcloud.com`
+  Where `$SLACK_CUSTOM_DOMAIN` is something like `slack.bevry.me` where `bevry.me` is your domain name. Then create CNAME record with your DNS host pointing the slack custom domain to `slackin-YOUR_OPENSHIFT_NAMESPACE.rhcloud.com`
 
 1. Deploy slackin to your app:
   
   ``` shell
-  git clone https://github.com/balupton/slackin.git -b feature-openshift
+  git clone https://github.com/rauchg/slackin.git
   cd slackin
   git remote add openshift `rhc app-show slackin | grep Git | sed 's/^.*ssh/ssh/'`
-  git push openshift feature-openshift:master --force
+  git push openshift master --force
   cd ..
   rm -Rf slackin
   ```
